@@ -128,9 +128,12 @@ author:
   email: # See home page
   fediverse: "@jessicarod@transfem.social"
   links:
-    - label: "Contact for Signal"
+    - label: "@jscarod (📩🔢)"
       label-color: "signal"
       icon: "fab fa-fw fa-signal-messenger"
+    - label: "@jscarod (📩🔑)"
+      label-color: "whatsapp"
+      icon: "fab fa-fw fa-whatsapp"
     - label: "0000-0002-2164-3772"
       icon: "fab fa-fw fa-orcid"
       url: "https://orcid.org/0000-0002-2164-3772"
