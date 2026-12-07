@@ -12,8 +12,7 @@ This is my personal website, where I blog about life, ideas, and everything else
 to say, something to share, something I feel.
  
 Email comments or questions to <span style="white-space:nowrap;"><code>[hi at jessicarod, dot ca]</code></span>
-([please no PGP]({{ "/pgp" | absolute_url }})). I'm most active on Signal; ask for my username via email or Instagram
-for the quickest response.
+([please no PGP]({{ "/pgp" | absolute_url }})). I'm most active on Signal & WhatsApp (get the digits/key via email or Insta DMs).
 
 Various accounts of mine are included in the sidebar/follow button and footer, and more are cross-linked with my 
 ORCID record. Anything else _might_ be me if it links back to this website.
