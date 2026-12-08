@@ -8,6 +8,7 @@ Find me across the Internet:
 - **_Messaging_**
   - Signal: @jscarod (message me for the username digits)
   - WhatsApp: @jscarod (message me for the key)
+  - Email: hi at (see the masthead) dot ca
 - **_Primary_**
   - ORCID iD: <a href="https://orcid.org/0000-0002-2164-3772" aria-label="View ORCID record - 0000-0002-2164-3772"><i class="fab fa-fw fa-orcid" aria-hidden="true" style="color: #A6CE39" />https://orcid.org/0000-0002-2164-3772</a>
   - GitHub: [@jessicarod7](https://github.com/jessicarod7)
@@ -21,7 +22,7 @@ Find me across the Internet:
   - [envs.net](https://envs.net/): `~jessicarod`
 - _Social Media_
   - Facebook: [@jessicarod7](https://facebook.com/jessicarod7)
-  - Tumblr: [@jessiacrod](https://www.tumblr.com/jessicarod)
+  - Tumblr: [@jessicarod](https://www.tumblr.com/jessicarod)
   - Sharkey (Fediverse): [@jessicarod@transfem.social](https://transfem.social/@jessicarod)
 - _Gaming_
   - Steam: [Racer_77](https://steamcommunity.com/id/Racer_77/)
