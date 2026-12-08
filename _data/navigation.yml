@@ -4,5 +4,5 @@ main:
     url: /blog/
   - title: "About"
     url: /about
-  - title: "RSS"
-    url: /feed.xml
+  - title: "Links"
+    url: /links
