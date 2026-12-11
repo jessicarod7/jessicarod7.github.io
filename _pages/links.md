@@ -11,7 +11,7 @@ Find me across the Internet:
   - Email: hi at <span class="click-reveal" aria-hidden="true"><!--jennyroderick--></span>jessicarod, dot <!--me-->ca
     - ([please no PGP]({{ "/pgp" | absolute_url }}))
 - **_Primary_**
-  - ORCID iD: <a href="https://orcid.org/0000-0002-2164-3772" aria-label="View ORCID record - 0000-0002-2164-3772"><i class="fab fa-fw fa-orcid" aria-hidden="true" style="color: #A6CE39" />https://orcid.org/0000-0002-2164-3772</a>
+  - ORCID: <a href="https://orcid.org/0000-0002-2164-3772" aria-label="View ORCID record - 0000-0002-2164-3772"><i class="fab fa-fw fa-orcid" aria-hidden="true" style="color: #A6CE39" />https://orcid.org/0000-0002-2164-3772</a>
   - Bluesky: [@jessicarod.ca](https://bsky.app/profile/jessicarod.ca)
   - Instagram: [@jessica_rod7](https://instagram.com/jessica_rod7)
   - GitHub: [@jessicarod7](https://github.com/jessicarod7)
