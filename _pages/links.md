@@ -22,7 +22,7 @@ Find me across the Internet:
 - _Communities_
   - Wikipedia: [Racer J77](https://en.wikipedia.org/wiki/User:Racer_J77)
   - Google Scholar: [Citations](https://scholar.google.com/citations?user=nME01h4AAAAJ)
-  - [envs.net](https://envs.net/): `~jessicarod`
+  - envs.net: [`~jessicarod`](https://jessicarod.envs.net/)
 - _Social Media_
   - Facebook: [@jessicarod7](https://facebook.com/jessicarod7)
   - Tumblr: [@jessicarod](https://www.tumblr.com/jessicarod)
