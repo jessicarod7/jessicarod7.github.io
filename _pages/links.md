@@ -13,6 +13,7 @@ Find me across the Internet:
 - **_Primary_**
   - ORCID: <a href="https://orcid.org/0000-0002-2164-3772" aria-label="View ORCID record - 0000-0002-2164-3772"><i class="fab fa-fw fa-orcid" aria-hidden="true" style="color: #A6CE39" />https://orcid.org/0000-0002-2164-3772</a>
   - Atmosphere (Bluesky): [@jessicarod.ca](https://bsky.app/profile/jessicarod.ca) ([`did:plc:6kvksj3wt2zk7we3l7z6et6q`](https://bsky.app/profile/did:plc:6kvksj3wt2zk7we3l7z6et6q))
+    - Bridged to Fediverse: `@jessicarod.ca@bsky.brid.gy` 
   - Instagram: [@jessica_rod7](https://instagram.com/jessica_rod7)
   - GitHub: [@jessicarod7](https://github.com/jessicarod7)
   - LinkedIn: [in/jessica-rod7](https://linkedin.com/in/jessica-rod7)
